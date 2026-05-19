@@ -1,2 +1,20 @@
-# sql-sales-analysis
-SQL pet-project for sales data analysis
+SQL Sales Analysis
+О проекте
+Pet-project по анализу данных интернет-магазина с использованием SQL.
+Что было сделано
+Создана таблица заказов
+Выполнен анализ выручки
+Проанализированы категории товаров
+Выполнен анализ продаж по городам
+Использованы SQL-запросы для агрегации и фильтрации данных
+Используемые SQL-конструкции
+SELECT
+WHERE
+GROUP BY
+ORDER BY
+COUNT
+SUM
+AVG
+MAX
+Файл проекта
+sales_analysis.sql
